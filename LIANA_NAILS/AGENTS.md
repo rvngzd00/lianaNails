@@ -1,0 +1,2 @@
+# Agent contract
+Preserve the existing React JS + Vite + CSS source and original Merlot Atelier direction. No TS/Tailwind, mockup screenshots as UI, unnecessary WebGL, placeholder links, generic sliders, fabricated reviews or facts. Inspect browser and run actual build. Read status, research, rights and QA. Prioritize visible polish and testable interactions. Ask no nonessential questions. Keep noindex and demo mode. Never submit to salon without explicit authorization. Do not mark work done without evidence. Use the actual source tree, not offline HTML, for development.

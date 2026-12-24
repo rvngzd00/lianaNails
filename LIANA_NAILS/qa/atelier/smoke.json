@@ -1,0 +1,47 @@
+[
+  {
+    "url": "preview/standalone.html",
+    "errors": [],
+    "stats": {
+      "lang": "lv",
+      "images": 12,
+      "fonts": 6,
+      "anim": "reveal"
+    },
+    "requests": 1,
+    "top": 87.65625,
+    "red": 5
+  },
+  {
+    "url": "http://127.0.0.1:5174",
+    "errors": [],
+    "stats": {
+      "lang": "lv",
+      "images": 12,
+      "fonts": 6,
+      "anim": "reveal"
+    },
+    "requests": 31,
+    "top": 87.65625,
+    "red": 5
+  },
+  {
+    "url": "http://127.0.0.1:4176",
+    "errors": [],
+    "stats": {
+      "lang": "lv",
+      "images": 12,
+      "fonts": 6,
+      "anim": "reveal"
+    },
+    "requests": 18,
+    "top": 87.65625,
+    "red": 5
+  },
+  {
+    "injectedFailure": "mocha.webp HTTP 404",
+    "alt": "Kakao un zelts · Digitāla skice · nav salona darbs",
+    "headingVisibleWhileHeroPending": true,
+    "otherGalleryAndRequestAccessible": true
+  }
+]

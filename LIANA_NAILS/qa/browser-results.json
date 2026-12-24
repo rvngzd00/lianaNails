@@ -1,0 +1,69 @@
+{
+  "engine": "Chromium, offline React 16 UMD compatibility runner; not Vite build",
+  "viewports": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 414,
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 820,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "tests": {
+    "language_switch": true,
+    "mobile_menu": true,
+    "all_nail_color": true,
+    "individual_nail": true,
+    "finish": true,
+    "compare": true,
+    "design_transfer": true,
+    "form_review": true,
+    "filter": true,
+    "zoom": true,
+    "escape": true,
+    "russian": true,
+    "latvian": true
+  },
+  "errors": []
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S1",
+    "url": "https://www.beautynailhairsalons.com/LV/Riga/1555261378058327/Liana-Nails-manik%C4%ABra-un-skaistuma-studija",
+    "observation": "Recent mirrored profile; name, address, phone, categories, dated posts and hours.",
+    "checked": "2026-12-16"
+  },
+  {
+    "id": "S2",
+    "url": "https://skaists.lv/m/liana-nails-manikira-studija-riga",
+    "observation": "Service catalogue, Dzirnavu address and €25 / 60 min gel manicure; a booking UI exists but live availability not verified.",
+    "checked": "2026-12-16"
+  },
+  {
+    "id": "S3",
+    "url": "https://www.baratikor.com/lianagelanagi/",
+    "observation": "Historical profile: photos dated 2015, services, brands, old address and email.",
+    "checked": "2026-12-16"
+  },
+  {
+    "id": "S4",
+    "url": "https://www.baratikor.com/lianagelanagi/contacts/index",
+    "observation": "Historical contact: Merķeļa iela 11, same phone, gelishmanikirs@inbox.lv.",
+    "checked": "2026-12-16"
+  },
+  {
+    "id": "S5",
+    "url": "https://skaistumsgids.lv/manikirs/riga/",
+    "observation": "Corroborates Dzirnavu iela 100 and phone.",
+    "checked": "2026-12-16"
+  },
+  {
+    "id": "S6",
+    "url": "https://www.facebook.com/1555261378058327/",
+    "observation": "Linked by S1; direct access blocked; ownership and current profile not independently verified.",
+    "checked": "2026-12-16"
+  },
+  {
+    "id": "S7",
+    "url": "https://lv.cybo.com/LV/me%C5%BEaparks/manik%C4%ABrs-un-pedik%C4%ABrs?p=11",
+    "observation": "Older/conflicting Merķeļa listing.",
+    "checked": "2026-12-16"
+  }
+]

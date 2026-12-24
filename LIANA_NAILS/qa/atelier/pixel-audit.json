@@ -1,0 +1,2282 @@
+{
+  "results": [
+    {
+      "lang": "lv",
+      "width": 320,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.58
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.58
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.04
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 15.44
+        },
+        {
+          "text": "Merlo satīns",
+          "large": false,
+          "min": 18.68
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 15.44
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "lv",
+      "width": 390,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.58
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.58
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.04
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 15.44
+        },
+        {
+          "text": "Merlo satīns",
+          "large": false,
+          "min": 18.68
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 15.44
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "lv",
+      "width": 768,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.87
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.07
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.39
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.74
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.59
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 18.97
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 13.19
+        },
+        {
+          "text": "Merlo satīns",
+          "large": false,
+          "min": 9.22
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 9.67
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "lv",
+      "width": 820,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.21
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.39
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.95
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.63
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.57
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 19.11
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 13.45
+        },
+        {
+          "text": "Merlo satīns",
+          "large": false,
+          "min": 7.98
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 9.67
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "lv",
+      "width": 1024,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.13
+        },
+        {
+          "text": "Pakalpojumi",
+          "large": false,
+          "min": 18.12
+        },
+        {
+          "text": "Nagu ateljē",
+          "large": false,
+          "min": 19.01
+        },
+        {
+          "text": "Ideju galerija",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Kontakti",
+          "large": false,
+          "min": 17.45
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.01
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 10
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.63
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.59
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 18.42
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 11.46
+        },
+        {
+          "text": "Merlo satīns",
+          "large": true,
+          "min": 9.35
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 10.94
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "lv",
+      "width": 1280,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Pakalpojumi",
+          "large": false,
+          "min": 18.12
+        },
+        {
+          "text": "Nagu ateljē",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Ideju galerija",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Kontakti",
+          "large": false,
+          "min": 16.05
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.87
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.88
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 11.34
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.63
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.41
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 18.42
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 12.47
+        },
+        {
+          "text": "Merlo satīns",
+          "large": true,
+          "min": 17.39
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 15.18
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "lv",
+      "width": 1440,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Pakalpojumi",
+          "large": false,
+          "min": 18.17
+        },
+        {
+          "text": "Nagu ateljē",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Ideju galerija",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Kontakti",
+          "large": false,
+          "min": 16.8
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.91
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.79
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 12.48
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.95
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.63
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.41
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 18.99
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 14.62
+        },
+        {
+          "text": "Merlo satīns",
+          "large": true,
+          "min": 18.52
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 14.8
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "lv",
+      "width": 1920,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Pakalpojumi",
+          "large": false,
+          "min": 18.72
+        },
+        {
+          "text": "Nagu ateljē",
+          "large": false,
+          "min": 19.08
+        },
+        {
+          "text": "Ideju galerija",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Kontakti",
+          "large": false,
+          "min": 17.58
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 19.04
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 15.54
+        },
+        {
+          "text": "Manikīra studija   /   Rīga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Skaistums",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "detaļās.",
+          "large": true,
+          "min": 12.77
+        },
+        {
+          "text": "Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.",
+          "large": false,
+          "min": 18.41
+        },
+        {
+          "text": "Pieteikt vizīti",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Izmēģināt toņus",
+          "large": false,
+          "min": 19.35
+        },
+        {
+          "text": "Privāta demonstrācija · neoficiāla vietne",
+          "large": false,
+          "min": 15.6
+        },
+        {
+          "text": "Merlo satīns",
+          "large": true,
+          "min": 18.78
+        },
+        {
+          "text": "Digitāla skice · nav salona darbs",
+          "large": false,
+          "min": 14.56
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.58
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 12.58
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.04
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 15.44
+        },
+        {
+          "text": "Merlot satin",
+          "large": false,
+          "min": 18.63
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 15.44
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.58
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 12.58
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.04
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 15.44
+        },
+        {
+          "text": "Merlot satin",
+          "large": false,
+          "min": 18.68
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 15.44
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.87
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.07
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.39
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.95
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 12.77
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.57
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 18.69
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 11.45
+        },
+        {
+          "text": "Merlot satin",
+          "large": false,
+          "min": 7.33
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 9.18
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 820,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.21
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.39
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.95
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 12.63
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.57
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 18.85
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 13.51
+        },
+        {
+          "text": "Merlot satin",
+          "large": false,
+          "min": 8.76
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 9.67
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 1024,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.13
+        },
+        {
+          "text": "Services",
+          "large": false,
+          "min": 18.12
+        },
+        {
+          "text": "Nail atelier",
+          "large": false,
+          "min": 19.01
+        },
+        {
+          "text": "Inspiration",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Contact",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.33
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 17.94
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.01
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 18.61
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 12.26
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.57
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 16.32
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 14.27
+        },
+        {
+          "text": "Merlot satin",
+          "large": true,
+          "min": 10.55
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 11.69
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 1280,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Services",
+          "large": false,
+          "min": 18.25
+        },
+        {
+          "text": "Nail atelier",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Inspiration",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Contact",
+          "large": false,
+          "min": 18.18
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 19.01
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.96
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.79
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 11.34
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 11.73
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.69
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 18.41
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 15.48
+        },
+        {
+          "text": "Merlot satin",
+          "large": true,
+          "min": 17.88
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 15.18
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Services",
+          "large": false,
+          "min": 18.37
+        },
+        {
+          "text": "Nail atelier",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Inspiration",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Contact",
+          "large": false,
+          "min": 18.67
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 19
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.79
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 12.48
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 11.82
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.69
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 18.59
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 15.64
+        },
+        {
+          "text": "Merlot satin",
+          "large": true,
+          "min": 18.52
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 14.86
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "width": 1920,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Services",
+          "large": false,
+          "min": 18.82
+        },
+        {
+          "text": "Nail atelier",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Inspiration",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Contact",
+          "large": false,
+          "min": 19
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.87
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 15.54
+        },
+        {
+          "text": "Nail studio   /   Riga",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Beauty",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "in detail.",
+          "large": true,
+          "min": 12.26
+        },
+        {
+          "text": "Try a shade, explore finishes and design your manicure before a visit in central Riga.",
+          "large": false,
+          "min": 18.59
+        },
+        {
+          "text": "Request a visit",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Try on shades",
+          "large": false,
+          "min": 19.35
+        },
+        {
+          "text": "Private demo · unofficial site",
+          "large": false,
+          "min": 15.6
+        },
+        {
+          "text": "Merlot satin",
+          "large": true,
+          "min": 18.83
+        },
+        {
+          "text": "Digital concept · not salon work",
+          "large": false,
+          "min": 14.56
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.58
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.58
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.04
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 15.44
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 15.44
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 390,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.58
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.73
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.58
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.04
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 18.73
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 15.44
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": false,
+          "min": 18.68
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 15.44
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 768,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.87
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.07
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.39
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.63
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.57
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 11.93
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 11.45
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": false,
+          "min": 7.98
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 9.85
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 820,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.21
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.39
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.99
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.52
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.41
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 8.59
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 11.45
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": false,
+          "min": 7.14
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 9.67
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 1024,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.13
+        },
+        {
+          "text": "Услуги",
+          "large": false,
+          "min": 18.06
+        },
+        {
+          "text": "Ателье ногтей",
+          "large": false,
+          "min": 18.54
+        },
+        {
+          "text": "Вдохновение",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Контакты",
+          "large": false,
+          "min": 19.01
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.82
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.01
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.61
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 18.61
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.95
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.52
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.48
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 11.09
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 11.46
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": true,
+          "min": 8.13
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 9.79
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 1280,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Услуги",
+          "large": false,
+          "min": 18.12
+        },
+        {
+          "text": "Ателье ногтей",
+          "large": false,
+          "min": 18.91
+        },
+        {
+          "text": "Вдохновение",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Контакты",
+          "large": false,
+          "min": 16.11
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.83
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.87
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 11.34
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.52
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.68
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 6.42
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 12.47
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": true,
+          "min": 14.02
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 15.18
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Услуги",
+          "large": false,
+          "min": 18.12
+        },
+        {
+          "text": "Ателье ногтей",
+          "large": false,
+          "min": 18.96
+        },
+        {
+          "text": "Вдохновение",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Контакты",
+          "large": false,
+          "min": 16.94
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 18.91
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 18.79
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 12.55
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.95
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.49
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.47
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 18.86
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 13.12
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": true,
+          "min": 18.27
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 14.8
+        }
+      ],
+      "pass": true
+    },
+    {
+      "lang": "ru",
+      "width": 1920,
+      "labels": [
+        {
+          "text": "LIANA",
+          "large": true,
+          "min": 19
+        },
+        {
+          "text": "NAILS",
+          "large": false,
+          "min": 19.05
+        },
+        {
+          "text": "Услуги",
+          "large": false,
+          "min": 18.42
+        },
+        {
+          "text": "Ателье ногтей",
+          "large": false,
+          "min": 19
+        },
+        {
+          "text": "Вдохновение",
+          "large": false,
+          "min": 19.09
+        },
+        {
+          "text": "Контакты",
+          "large": false,
+          "min": 18.58
+        },
+        {
+          "text": "LV",
+          "large": false,
+          "min": 18.74
+        },
+        {
+          "text": "EN",
+          "large": false,
+          "min": 19.01
+        },
+        {
+          "text": "RU",
+          "large": false,
+          "min": 19.12
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 15.54
+        },
+        {
+          "text": "Студия маникюра   /   Рига",
+          "large": false,
+          "min": 12.96
+        },
+        {
+          "text": "Красота",
+          "large": true,
+          "min": 18.97
+        },
+        {
+          "text": "в деталях.",
+          "large": true,
+          "min": 12.52
+        },
+        {
+          "text": "Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.",
+          "large": false,
+          "min": 18.41
+        },
+        {
+          "text": "Запросить запись",
+          "large": false,
+          "min": 14.96
+        },
+        {
+          "text": "Примерить оттенки",
+          "large": false,
+          "min": 19.35
+        },
+        {
+          "text": "Частная демонстрация · неофициальный сайт",
+          "large": false,
+          "min": 15.41
+        },
+        {
+          "text": "Бордовый атлас",
+          "large": true,
+          "min": 18.54
+        },
+        {
+          "text": "Цифровой эскиз · не работа салона",
+          "large": false,
+          "min": 14.56
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "colors": {
+    "light": [
+      [
+        211,
+        192,
+        180
+      ],
+      [
+        211,
+        192,
+        180
+      ],
+      [
+        221,
+        201,
+        189
+      ],
+      [
+        220,
+        200,
+        188
+      ],
+      [
+        200,
+        180,
+        168
+      ]
+    ],
+    "lightHighlight": [
+      249,
+      243,
+      238
+    ],
+    "dark": [
+      [
+        39,
+        29,
+        39
+      ],
+      [
+        39,
+        29,
+        39
+      ],
+      [
+        40,
+        29,
+        41
+      ],
+      [
+        39,
+        29,
+        41
+      ],
+      [
+        38,
+        27,
+        37
+      ]
+    ],
+    "darkHighlight": [
+      181,
+      179,
+      183
+    ],
+    "matte": [
+      [
+        39,
+        29,
+        39
+      ],
+      [
+        39,
+        29,
+        39
+      ],
+      [
+        40,
+        29,
+        41
+      ],
+      [
+        39,
+        29,
+        41
+      ],
+      [
+        38,
+        27,
+        37
+      ]
+    ],
+    "matteHighlight": [
+      50,
+      44,
+      55
+    ],
+    "french": [
+      [
+        104,
+        26,
+        48
+      ],
+      [
+        104,
+        26,
+        48
+      ],
+      [
+        108,
+        26,
+        50
+      ],
+      [
+        108,
+        26,
+        50
+      ],
+      [
+        99,
+        25,
+        45
+      ]
+    ],
+    "frenchHighlight": [
+      207,
+      178,
+      186
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import json
+from datetime import date,timedelta
+root=Path(__file__).resolve().parent
+report={'engine':'Chromium, offline React 16 UMD compatibility runner; not Vite build','viewports':[],'tests':{},'errors':[]}
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1000},reduced_motion='reduce');page.on('pageerror',lambda e:report['errors'].append(str(e)))
+ page.set_content((root.parent/'preview/standalone.html').read_text());page.wait_for_selector('h1',timeout=10000);page.screenshot(path=str(root/'screenshots/desktop.png'),full_page=False);page.locator('#designer').screenshot(path=str(root/'screenshots/designer.png'));page.locator('#gallery').screenshot(path=str(root/'screenshots/gallery.png'))
+ for w in [320,360,375,390,414,480,768,820,1024,1280,1440,1920]:
+  page.set_viewport_size({'width':w,'height':900});page.wait_for_timeout(70); report['viewports'].append({'width':w,'overflow':page.evaluate('document.documentElement.scrollWidth > innerWidth')})
+ page.set_viewport_size({'width':390,'height':844});page.evaluate('window.scrollTo(0,0)');page.screenshot(path=str(root/'screenshots/mobile.png'));page.locator('#designer').screenshot(path=str(root/'screenshots/mobile-designer.png'))
+ page.get_by_role('button',name='EN',exact=True).click();report['tests']['language_switch']=page.locator('html').get_attribute('lang')=='en';page.get_by_role('button',name='Menu',exact=True).click();report['tests']['mobile_menu']=page.locator('nav').is_visible();page.get_by_role('button',name='Menu',exact=True).click()
+ page.get_by_role('button',name='Red',exact=True).click();report['tests']['all_nail_color']=page.locator('#designer .nail-mask path[fill="#bd2038"]').count()>=5
+ page.get_by_role('button',name='1',exact=True).click();page.get_by_role('button',name='Olive',exact=True).click();report['tests']['individual_nail']=page.locator('.designer-visual .nail-mask path[fill="#77785d"]').count()==1
+ page.get_by_role('button',name='Matte',exact=True).click();report['tests']['finish']=page.locator('.designer-visual .nail-mask path[opacity=".94"]').count()==5
+ page.locator('.compare-grid input').focus();page.keyboard.press('End');page.keyboard.press('ArrowLeft');page.locator('.compare-grid input').fill('75');report['tests']['compare']=page.locator('.compare-line').get_attribute('style').find('75%')>=0
+ page.get_by_role('button',name='Add to request',exact=False).first.click();report['tests']['design_transfer']='Olive' in page.locator('.booking-design').inner_text();page.get_by_label('Preferred date').fill(str(date.today()+timedelta(days=2)));page.get_by_label('Name',exact=True).fill('Test Client');page.get_by_label('Phone or email').fill('test@example.invalid');page.get_by_role('button',name='Review request').click();report['tests']['form_review']='Nothing has been sent' in page.locator('.request-summary').inner_text();page.locator('#appointment').screenshot(path=str(root/'screenshots/mobile-request.png'))
+ page.get_by_role('button',name='Minimal',exact=True).click();report['tests']['filter']=page.locator('.gallery-item').count()==2;page.get_by_role('button',name='Inspect Milky nude').click();page.locator('.modal input').fill('2');report['tests']['zoom']='200%' in page.locator('.zoom-window img').get_attribute('style');page.keyboard.press('Escape');report['tests']['escape']=page.locator('.modal').count()==0
+ page.get_by_role('button',name='RU',exact=True).click();report['tests']['russian']=page.locator('html').get_attribute('lang')=='ru';page.set_viewport_size({'width':1440,'height':1000});page.evaluate('window.scrollTo(0,0)');page.screenshot(path=str(root/'screenshots/russian.png'));page.get_by_role('button',name='LV',exact=True).click();report['tests']['latvian']=page.locator('html').get_attribute('lang')=='lv';page.get_by_role('button',name='EN',exact=True).click();page.evaluate('window.scrollTo(0,0)');page.screenshot(path=str(root/'screenshots/english.png'));b.close()
+(root/'browser-results.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))

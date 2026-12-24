@@ -1,0 +1,236 @@
+[
+  {
+    "filename": "public/assets/campaign.webp",
+    "url": "/assets/campaign.webp",
+    "source": "OpenAI built-in imagegen, exec-bd233880-7d5f-42e6-acde-7844f3120107.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Responsive hero, macro view and request",
+    "dimensions": [
+      1774,
+      887
+    ],
+    "format": "WebP",
+    "bytes": 155370
+  },
+  {
+    "filename": "public/assets/hand.webp",
+    "url": "/assets/hand.webp",
+    "source": "Generated concept photograph (image generation ID bd22c083-1dae-4622-abfc-b70e1e428133)",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Designer, comparison and request",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "format": "WebP",
+    "bytes": 190492
+  },
+  {
+    "filename": "public/assets/iris.webp",
+    "url": "/assets/iris.webp",
+    "source": "OpenAI built-in imagegen, exec-a31938a3-0358-4d89-be6d-57feee5bcfa4.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Lash preview and request",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "format": "WebP",
+    "bytes": 277028
+  },
+  {
+    "filename": "public/assets/lacquer.webp",
+    "url": "/assets/lacquer.webp",
+    "source": "OpenAI built-in imagegen, exec-ab5791ff-e8d3-429a-9dd6-c5eb937656a2.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Services",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "format": "WebP",
+    "bytes": 210082
+  },
+  {
+    "filename": "public/assets/mocha.webp",
+    "url": "/assets/mocha.webp",
+    "source": "OpenAI built-in imagegen, exec-770a6355-2ca1-480a-b304-974999fbbab7.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Gallery, macro view and request",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "format": "WebP",
+    "bytes": 286856
+  },
+  {
+    "filename": "public/assets/pearl.webp",
+    "url": "/assets/pearl.webp",
+    "source": "OpenAI built-in imagegen, exec-fa6b6005-a48e-4c4b-b191-d49afcac54d8.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Gallery, macro view and request",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "format": "WebP",
+    "bytes": 318554
+  },
+  {
+    "filename": "public/assets/roseart.webp",
+    "url": "/assets/roseart.webp",
+    "source": "OpenAI built-in imagegen, exec-bb0a92a3-88c2-4ca0-93ff-dc16fe6ea9b0.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Gallery, macro view and request",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "format": "WebP",
+    "bytes": 108416
+  },
+  {
+    "filename": "public/assets/scarlet.webp",
+    "url": "/assets/scarlet.webp",
+    "source": "OpenAI built-in imagegen, exec-11a88890-7f7b-463b-a7cc-54dace775f48.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Gallery, macro view and request",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "format": "WebP",
+    "bytes": 116660
+  },
+  {
+    "filename": "public/assets/drop.webp",
+    "url": "/assets/drop.webp",
+    "source": "OpenAI built-in imagegen, exec-96f4a6e7-fcd3-449f-a41c-25a4cc3f5ea9.png",
+    "source_url": null,
+    "rights_status": "Generated concept for private demo. Branded publication requires owner approval.",
+    "verified_business_work": false,
+    "intended_component": "Appointment",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "format": "WebP",
+    "bytes": 72930
+  },
+  {
+    "filename": "public/fonts/old-standard-tt-cyrillic-400-normal.woff2",
+    "url": "/fonts/old-standard-tt-cyrillic-400-normal.woff2",
+    "source": "@fontsource/old-standard-tt@5.3.1",
+    "source_url": "https://www.npmjs.com/package/@fontsource/old-standard-tt/v/5.3.1",
+    "rights_status": "SIL OFL 1.1 • public/fonts/old-standard-tt-LICENSE.txt",
+    "intended_component": "Display and editorial",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 14532
+  },
+  {
+    "filename": "public/fonts/old-standard-tt-latin-ext-400-normal.woff2",
+    "url": "/fonts/old-standard-tt-latin-ext-400-normal.woff2",
+    "source": "@fontsource/old-standard-tt@5.3.1",
+    "source_url": "https://www.npmjs.com/package/@fontsource/old-standard-tt/v/5.3.1",
+    "rights_status": "SIL OFL 1.1 • public/fonts/old-standard-tt-LICENSE.txt",
+    "intended_component": "Display and editorial",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 26708
+  },
+  {
+    "filename": "public/fonts/old-standard-tt-latin-400-normal.woff2",
+    "url": "/fonts/old-standard-tt-latin-400-normal.woff2",
+    "source": "@fontsource/old-standard-tt@5.3.1",
+    "source_url": "https://www.npmjs.com/package/@fontsource/old-standard-tt/v/5.3.1",
+    "rights_status": "SIL OFL 1.1 • public/fonts/old-standard-tt-LICENSE.txt",
+    "intended_component": "Display and editorial",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 23676
+  },
+  {
+    "filename": "public/fonts/old-standard-tt-cyrillic-400-italic.woff2",
+    "url": "/fonts/old-standard-tt-cyrillic-400-italic.woff2",
+    "source": "@fontsource/old-standard-tt@5.3.1",
+    "source_url": "https://www.npmjs.com/package/@fontsource/old-standard-tt/v/5.3.1",
+    "rights_status": "SIL OFL 1.1 • public/fonts/old-standard-tt-LICENSE.txt",
+    "intended_component": "Display and editorial",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 16348
+  },
+  {
+    "filename": "public/fonts/old-standard-tt-latin-ext-400-italic.woff2",
+    "url": "/fonts/old-standard-tt-latin-ext-400-italic.woff2",
+    "source": "@fontsource/old-standard-tt@5.3.1",
+    "source_url": "https://www.npmjs.com/package/@fontsource/old-standard-tt/v/5.3.1",
+    "rights_status": "SIL OFL 1.1 • public/fonts/old-standard-tt-LICENSE.txt",
+    "intended_component": "Display and editorial",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 28428
+  },
+  {
+    "filename": "public/fonts/old-standard-tt-latin-400-italic.woff2",
+    "url": "/fonts/old-standard-tt-latin-400-italic.woff2",
+    "source": "@fontsource/old-standard-tt@5.3.1",
+    "source_url": "https://www.npmjs.com/package/@fontsource/old-standard-tt/v/5.3.1",
+    "rights_status": "SIL OFL 1.1 • public/fonts/old-standard-tt-LICENSE.txt",
+    "intended_component": "Display and editorial",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 25560
+  },
+  {
+    "filename": "public/fonts/onest-cyrillic-wght-normal.woff2",
+    "url": "/fonts/onest-cyrillic-wght-normal.woff2",
+    "source": "@fontsource-variable/onest@5.3.2",
+    "source_url": "https://www.npmjs.com/package/@fontsource-variable/onest/v/5.3.2",
+    "rights_status": "SIL OFL 1.1 • public/fonts/onest-LICENSE.txt",
+    "intended_component": "Body and interface",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 15860
+  },
+  {
+    "filename": "public/fonts/onest-latin-ext-wght-normal.woff2",
+    "url": "/fonts/onest-latin-ext-wght-normal.woff2",
+    "source": "@fontsource-variable/onest@5.3.2",
+    "source_url": "https://www.npmjs.com/package/@fontsource-variable/onest/v/5.3.2",
+    "rights_status": "SIL OFL 1.1 • public/fonts/onest-LICENSE.txt",
+    "intended_component": "Body and interface",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 28452
+  },
+  {
+    "filename": "public/fonts/onest-latin-wght-normal.woff2",
+    "url": "/fonts/onest-latin-wght-normal.woff2",
+    "source": "@fontsource-variable/onest@5.3.2",
+    "source_url": "https://www.npmjs.com/package/@fontsource-variable/onest/v/5.3.2",
+    "rights_status": "SIL OFL 1.1 • public/fonts/onest-LICENSE.txt",
+    "intended_component": "Body and interface",
+    "dimensions": null,
+    "format": "WOFF2",
+    "bytes": 33760
+  }
+]

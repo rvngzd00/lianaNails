@@ -1,0 +1,556 @@
+.photo,
+.eye > div {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.5;
+  overflow: hidden;
+}
+.photo svg,
+.photo img,
+.compare-before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.eye > div {
+  transition: transform 0.28s var(--ease);
+}
+.hand {
+  transition: transform var(--reveal);
+}
+.polish {
+  transition: fill 0.34s var(--ease);
+  opacity: 0.975;
+}
+.reflection,
+.tip {
+  transition: opacity 0.32s ease;
+}
+.compare-view,
+.comparison {
+  position: relative;
+}
+.comparison {
+  overflow: hidden;
+  isolation: isolate;
+  user-select: none;
+  touch-action: pan-y;
+}
+.comparing .comparison {
+  cursor: ew-resize;
+}
+.comparing .comparison > * {
+  pointer-events: none;
+}
+.compare-line {
+  position: absolute;
+  inset-block: 0;
+  width: 1px;
+  background: white;
+}
+.compare-line span {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--paper);
+  color: var(--wine);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+}
+.compare-view:focus-within .compare-line span {
+  outline: 2px solid var(--berry);
+  outline-offset: -5px;
+}
+.before-label,
+.after-label {
+  position: absolute;
+  bottom: 12px;
+  background: #1f060dd9;
+  color: white;
+  font-size: 11px;
+  padding: 5px 10px;
+}
+.before-label {
+  left: 10px;
+}
+.after-label {
+  right: 10px;
+}
+.compare-view input {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+.compare-view:focus-within .comparison {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+.range-label {
+  display: grid;
+  font-size: 13px;
+  font-weight: 500;
+  gap: 6px;
+}
+input[type='range'] {
+  margin: 0;
+  width: 100%;
+  min-height: 44px;
+  cursor: ew-resize;
+  accent-color: var(--berry);
+}
+.atelier {
+  background: #260910;
+  color: var(--paper);
+}
+.designer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+  column-gap: 5%;
+  padding: clamp(44px, 4.2vw, 90px) var(--pad) clamp(44px, 4.2vw, 90px) 0;
+  max-width: 2100px;
+  margin: auto;
+}
+.atelier .eyebrow {
+  color: var(--rose);
+  font-size: 10px;
+}
+.atelier-title {
+  grid-column: 2;
+}
+.atelier-title p {
+  color: #ebd9d4;
+  line-height: 1.45;
+  font-size: 14px;
+}
+.atelier-title h2 {
+  color: var(--paper);
+  margin: 18px 0 8px;
+  font-size: clamp(48px, 4.9vw, 100px);
+}
+.atelier-title em {
+  color: var(--rose);
+}
+.designer-visual {
+  grid-area: 1/1/3/2;
+  align-self: center;
+  min-width: 0;
+}
+.designer-visual .comparison {
+  background: #190508;
+}
+.designer-visual .hand,
+.designer-visual .compare-before img {
+  position: relative;
+  width: 130%;
+  left: -15%;
+}
+.designer-visual .compare-before img {
+  height: 100%;
+}
+.visual-tools,
+.visual-tools button,
+.control-actions,
+.shade-name,
+.design-summary,
+.finger,
+.pills,
+.pills button {
+  display: flex;
+  align-items: center;
+}
+.visual-tools {
+  justify-content: space-between;
+  padding: 12px 0 0 var(--pad);
+  gap: 14px;
+}
+.visual-tools small {
+  color: #ebcec5;
+  font-size: 12px;
+  max-width: 60%;
+  line-height: 1.4;
+}
+.visual-tools button {
+  gap: 9px;
+  min-height: 44px;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+.visual-tools [aria-pressed='true'] {
+  color: var(--rose);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.controls {
+  min-width: 0;
+  align-self: start;
+  margin-top: 18px;
+}
+.finger {
+  gap: 4px;
+  padding-block: 6px;
+  border-block: 1px solid #fff3;
+}
+.finger button {
+  flex: 1;
+  font-size: 13px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+.finger span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.finger span:before {
+  content: '';
+  width: 13px;
+  height: 19px;
+  border-radius: 60% 60% 45% 45%;
+  background: var(--swatch);
+  border: 1px solid #fff6;
+}
+.finger button:first-child {
+  flex: 1.75;
+  white-space: nowrap;
+  padding: 0 6px;
+}
+.finger [aria-pressed='true'] {
+  background: #ffffff18;
+  color: var(--paper);
+}
+.shade-name {
+  justify-content: space-between;
+  margin: 17px 0 8px;
+  gap: 12px;
+}
+.selection {
+  font: italic 400 clamp(22px, 1.9vw, 36px) / 1.2 var(--serif);
+  text-align: right;
+  animation: reveal 0.32s var(--ease);
+}
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+}
+.swatches button {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  height: clamp(48px, 4.2vw, 78px);
+}
+.swatches span,
+.finish-chip {
+  width: min(78%, 54px);
+  aspect-ratio: 0.86;
+  border-radius: 52% 52% 45% 45%/60% 60% 38% 38%;
+  background-color: var(--swatch);
+  border: 1px solid #ffffff3d;
+  box-shadow:
+    inset -4px -6px 9px #16050c55,
+    inset 2px 3px 4px #fff2;
+  transition: transform 0.3s var(--ease);
+}
+.swatches span,
+.finish-chip.gloss,
+.finish-chip.french {
+  background-image:
+    radial-gradient(ellipse 10% 27% at 29% 30%, #ffffffe6, transparent 85%),
+    radial-gradient(ellipse at 38% 23%, #ffffff38, transparent 55%);
+}
+.swatches [aria-pressed='true'] span {
+  outline: 1px solid var(--paper);
+  outline-offset: 4px;
+  transform: translateY(-3px);
+}
+.choice-row {
+  margin-top: 19px;
+}
+.pills {
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.pills button {
+  min-height: 44px;
+  font-size: 14px;
+  gap: 8px;
+  position: relative;
+  justify-content: center;
+  line-height: 1.25;
+}
+.pills button:after {
+  position: absolute;
+  content: '';
+  inset: auto 0 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transition: transform 0.3s var(--ease);
+}
+.pills .active:after {
+  transform: scaleX(1);
+}
+.atelier .pills {
+  justify-content: space-between;
+  gap: 4px;
+  flex-wrap: nowrap;
+}
+.atelier .pills button {
+  color: #eacdc8;
+  font-size: clamp(12px, 0.98vw, 17px);
+}
+.atelier .pills .active {
+  color: white;
+}
+.pills .icon {
+  width: 17px;
+  height: 17px;
+}
+.finish-chip {
+  width: 17px;
+  aspect-ratio: 0.84;
+  overflow: hidden;
+}
+.finish-chip.french:before {
+  content: '';
+  display: block;
+  height: 35%;
+  border-radius: 0 0 50% 50%;
+  background: #fffaf0;
+}
+.design-summary {
+  gap: 16px;
+  margin-top: 20px;
+  padding: 16px 0;
+  border-top: 1px solid #fff3;
+  line-height: 1.5;
+}
+.design-summary .hand {
+  width: 100px;
+  flex: none;
+  aspect-ratio: 1.28;
+}
+.design-summary .hand > * {
+  width: 160%;
+  height: auto;
+  left: -30%;
+}
+.design-summary strong {
+  font-weight: 500;
+  font-size: 15px;
+}
+.design-summary small {
+  display: block;
+  color: #eccfc7;
+  font-size: 12px;
+}
+.control-actions {
+  gap: 24px;
+}
+.control-actions .button {
+  flex: auto;
+}
+.control-actions .text-link {
+  font-size: 13px;
+  gap: 7px;
+}
+.control-actions .text-link:after {
+  display: none;
+}
+@media (hover: hover) {
+  .swatches button:hover span {
+    transform: translateY(-4px);
+  }
+  .pills button:hover:after {
+    transform: scaleX(0.5);
+  }
+  .finger button:hover {
+    background: #fff2;
+  }
+  .visual-tools button:hover {
+    color: var(--rose);
+  }
+}
+@media (max-width: 1250px) {
+  .designer-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    column-gap: 4%;
+  }
+  .designer-visual .hand,
+  .designer-visual .compare-before img {
+    width: 150%;
+    left: -25%;
+  }
+  .visual-tools {
+    padding-left: 22px;
+  }
+}
+@media (max-width: 990px) {
+  .designer-grid {
+    grid-template-columns: 1fr;
+    max-width: 740px;
+    padding: var(--space) var(--pad);
+  }
+  .atelier-title,
+  .designer-visual {
+    grid-area: auto;
+  }
+  .designer-visual {
+    position: sticky;
+    z-index: 2;
+    top: var(--header);
+    background: #260910;
+    margin: 24px 0 0;
+  }
+  .controls button {
+    scroll-margin-block-start: min(99vw, calc(44svh + 64px));
+  }
+  .designer-visual .hand,
+  .designer-visual .compare-before img {
+    width: 130%;
+    left: -15%;
+  }
+  .visual-tools {
+    padding: 5px 0;
+  }
+  .atelier .pills button {
+    font-size: 14px;
+  }
+  .controls {
+    margin-top: 0;
+  }
+}
+@media (max-width: 760px) {
+  .designer-grid {
+    padding-block: 36px 46px;
+  }
+  .atelier-title h2 {
+    margin: 12px 0 4px;
+    font-size: clamp(40px, 11vw, 60px);
+  }
+  .atelier-title p {
+    font-size: 13px;
+  }
+  .designer-visual {
+    margin: 16px calc(-1 * var(--pad)) 0;
+  }
+  .designer-visual .comparison {
+    max-height: 42svh;
+  }
+  .designer-visual .hand,
+  .designer-visual .compare-before img {
+    width: 128%;
+    left: -14%;
+  }
+  .designer-visual .compare-before img {
+    height: auto;
+  }
+  .visual-tools {
+    padding: 0 var(--pad);
+  }
+  .visual-tools button {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .visual-tools small {
+    font-size: 10px;
+  }
+  .finger {
+    gap: 0;
+  }
+  .finger button {
+    font-size: 12px;
+  }
+  .finger span {
+    gap: 4px;
+  }
+  .atelier .pills button {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .atelier .pills .icon {
+    width: 14px;
+    height: 14px;
+  }
+  .swatches {
+    gap: 2px;
+  }
+  .swatches span {
+    width: 74%;
+  }
+  .control-actions {
+    gap: 15px;
+  }
+  .control-actions .button {
+    gap: 12px;
+    font-size: 13px;
+    padding: 12px;
+  }
+  .control-actions .text-link {
+    font-size: 12px;
+  }
+  .design-summary {
+    gap: 12px;
+  }
+  .design-summary .hand {
+    width: 80px;
+  }
+  .before-label,
+  .after-label {
+    font-size: 10px;
+    bottom: 7px;
+  }
+}
+@media (max-width: 365px) {
+  .pattern .icon {
+    display: none;
+  }
+  .control-actions .button .icon {
+    display: none;
+  }
+  .finger button:first-child {
+    padding: 0 3px;
+  }
+  .visual-tools button {
+    font-size: 11px;
+  }
+}
+/* Keep every nail in the frame and reserve space below for the controls. */
+@media (min-width: 520px) and (max-width: 990px),
+  (max-width: 519px) and (min-aspect-ratio: 2/3) {
+  .designer-visual {
+    width: min(100%, 90svh);
+    margin-inline: auto;
+  }
+  .designer-visual .comparison {
+    max-height: 44svh;
+  }
+  .designer-visual .hand,
+  .designer-visual .compare-before img {
+    width: 100%;
+    left: 0;
+    height: auto;
+  }
+  .visual-tools {
+    padding-inline: 0;
+  }
+}
+@media (max-height: 539px) {
+  .designer-visual {
+    position: relative;
+    top: 0;
+  }
+  .designer-visual .comparison {
+    max-height: none;
+  }
+  .controls button {
+    scroll-margin-block-start: 0;
+  }
+}

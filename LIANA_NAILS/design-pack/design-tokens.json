@@ -1,0 +1,14 @@
+{
+  "color": {
+    "ink": "#2a1719", "paper": "#fcf8f3", "wine": "#450d1c", "berry": "#78233a",
+    "blush": "#f5eae2", "rose": "#efc5b7", "muted": "#715954", "line": "#d5c6bd"
+  },
+  "font": {
+    "display": "Old Standard TT, Georgia, serif",
+    "body": "Onest Variable, system-ui, sans-serif"
+  },
+  "space": "clamp(68px,7vw,138px)",
+  "gutter": "clamp(22px,6.6vw,150px)",
+  "breakpoints": [360,365,380,520,670,760,900,990,1100,1180,1250],
+  "motion": "0.55s cubic-bezier(0.22,0.74,0.24,1) for nail inspection, reduced-motion override"
+}
