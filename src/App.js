@@ -90,9 +90,9 @@ class App extends React.Component {
   updateLanguage() {
     const lang = this.state.lang in messages ? this.state.lang : 'lv';
     document.documentElement.lang = lang;
-    document.title = 'LIANA NAILS — ' + messages[lang].footer;
+    document.title = 'LIANA NAILS — ' + 'Rīga';
     document.querySelector('meta[name=description]').content =
-      messages[lang].intro + ' ' + messages[lang].demo;
+      messages[lang].intro;
   }
 
   onKey(e) {
@@ -306,7 +306,6 @@ class App extends React.Component {
           el(
             'div',
             { className: 'hero-foot' },
-            el('small', null, t.demo),
             btn(
               [
                 el('span', { className: 'sample', key: 'color' }),
@@ -314,7 +313,6 @@ class App extends React.Component {
                   'span',
                   { key: 'name' },
                   t.campaign,
-                  el('small', null, t.concept),
                 ),
                 el(
                   'span',
@@ -350,7 +348,6 @@ class App extends React.Component {
                 loading: 'lazy',
                 alt: t.concept,
               }),
-              el('figcaption', null, t.concept),
             ),
             el(
               'div',
@@ -415,7 +412,7 @@ class App extends React.Component {
         el(
           'section',
           { className: 'section', id: 'gallery' },
-          el(Heading, { n: t.gallery, title: t.galleryA, desc: t.galleryNote }),
+          el(Heading, { n: t.gallery, title: t.galleryA }),
           el(
             'div',
             { className: 'filter-bar' },
@@ -612,7 +609,7 @@ class App extends React.Component {
         'footer',
         null,
         el('span', null, 'LIANA NAILS'),
-        el('span', null, t.demo),
+        el('strong', { className: 'site-signature' }, 'CRAFTED BY RVNGZD®'),
         el('a', { href: '#top' }, t.location),
       ),
       s.modal &&

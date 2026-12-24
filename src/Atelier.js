@@ -92,7 +92,7 @@ export function Atelier({ t, design, finger, update, pick, book }) {
         h(
           'div',
           { className: 'visual-tools' },
-          h('small', null, compare ? t.compareNote : t.concept),
+          h('small', null, compare ? t.compareNote : t.pan),
           finger >= 0
             ? h(
                 'button',

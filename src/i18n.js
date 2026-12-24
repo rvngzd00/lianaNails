@@ -1,7 +1,6 @@
 export const messages = {
   lv: {
     virtual: 'Virtuālā pielaikošana',
-    demo: 'Privāta demonstrācija · neoficiāla vietne',
     services: 'Pakalpojumi',
     design: 'Nagu ateljē',
     gallery: 'Ideju galerija',
@@ -12,7 +11,7 @@ export const messages = {
     intro:
       'Pielaiko toni, izvēlies pārklājumu un izveido savu manikīru pirms vizītes Rīgas centrā.',
     explore: 'Izmēģināt toņus',
-    concept: 'Digitāla skice · nav salona darbs',
+    concept: 'Manikīra ideja',
     location: 'Manikīra studija   /   Rīga',
     serviceIntro: 'Studijas pakalpojumi',
     serviceNote:
@@ -52,8 +51,6 @@ export const messages = {
     after: 'Tavs dizains',
     compareNote: 'Digitāla toņa maiņa vienā attēlā. Tā nav klienta pārvērtība.',
     galleryA: 'Manikīra idejas',
-    galleryNote:
-      'Mākslīgā intelekta radītas idejas. Attēlos nav redzami studijas darbi.',
     allStyles: 'Visi',
     minimal: 'Minimālisms',
     bold: 'Izteiksmīgs',
@@ -88,7 +85,6 @@ export const messages = {
       'Vēlamais datums un laiks ir tikai ieteikums. Studija apstiprina pierakstu atsevišķi.',
     menu: 'Izvēlne',
     language: 'Valoda',
-    footer: 'Privāta dizaina demonstrācija',
     finishHint: 'Attēlojums ir aptuvens.',
     remove: 'Noņemt dizainu',
     style: 'Stils',
@@ -145,7 +141,6 @@ export const messages = {
   },
   en: {
     virtual: 'Virtual try-on',
-    demo: 'Private demo · unofficial site',
     services: 'Services',
     design: 'Nail atelier',
     gallery: 'Inspiration',
@@ -156,7 +151,7 @@ export const messages = {
     intro:
       'Try a shade, explore finishes and design your manicure before a visit in central Riga.',
     explore: 'Try on shades',
-    concept: 'Digital concept · not salon work',
+    concept: 'Nail inspiration',
     location: 'Nail studio   /   Riga',
     serviceIntro: 'Studio services',
     serviceNote:
@@ -197,8 +192,6 @@ export const messages = {
     compareNote:
       'A digital color study on one image, unrelated to client results.',
     galleryA: 'Manicure ideas',
-    galleryNote:
-      'AI-generated ideas for inspiration. The images do not show studio work.',
     allStyles: 'All',
     minimal: 'Minimal',
     bold: 'Statement',
@@ -233,7 +226,6 @@ export const messages = {
       'Your preferred date and time are suggestions. Only the studio can confirm a visit.',
     menu: 'Menu',
     language: 'Language',
-    footer: 'Private design demo',
     finishHint: 'Preview is approximate.',
     remove: 'Remove design',
     style: 'Style',
@@ -292,7 +284,6 @@ export const messages = {
   },
   ru: {
     virtual: 'Виртуальная примерка',
-    demo: 'Частная демонстрация · неофициальный сайт',
     services: 'Услуги',
     design: 'Ателье ногтей',
     gallery: 'Вдохновение',
@@ -303,7 +294,7 @@ export const messages = {
     intro:
       'Примерьте оттенок, выберите покрытие и создайте свой маникюр до визита в студию в центре Риги.',
     explore: 'Примерить оттенки',
-    concept: 'Цифровой эскиз · не работа салона',
+    concept: 'Идея маникюра',
     location: 'Студия маникюра   /   Рига',
     serviceIntro: 'Услуги студии',
     serviceNote:
@@ -345,7 +336,6 @@ export const messages = {
     compareNote:
       'Цифровая примерка на одном фото. Это не результат работы салона.',
     galleryA: 'Идеи маникюра',
-    galleryNote: 'Идеи созданы с помощью ИИ. На фото нет работ студии.',
     allStyles: 'Все',
     minimal: 'Минимализм',
     bold: 'Акцент',
@@ -380,7 +370,6 @@ export const messages = {
       'Желаемые дата и время носят ориентировочный характер. Запись подтверждает студия.',
     menu: 'Меню',
     language: 'Язык',
-    footer: 'Частная демонстрация дизайна',
     finishHint: 'Визуализация приблизительна.',
     remove: 'Удалить дизайн',
     style: 'Стиль',

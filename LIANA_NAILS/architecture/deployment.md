@@ -1,2 +1,0 @@
-# Deployment
-Local: npm install; npm run dev; npm run build. Keep noindex and private access before owner authorization. Owner confirms domain, logo, content, data handling, booking flow and pricing. Publish only after consent; add localized metadata, hreflang, schema, sitemap after approval. No real contact submission until authorized. Hosting static frontend can be low-cost; confirm provider, domain and VAT separately.

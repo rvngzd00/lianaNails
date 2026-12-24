@@ -209,7 +209,7 @@ export function Macro({ item: initial, items, t, onClose, onSelect }) {
           },
         }),
       ),
-      h('small', null, t.concept, h('br'), t.pan),
+      h('small', null, t.pan),
       h(
         'button',
         { className: 'button light', onClick: () => onSelect(item) },

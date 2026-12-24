@@ -168,7 +168,6 @@ export function Appointment({
         'figure',
         { className: 'drop-study' },
         h('img', { src: asset('drop'), alt: t.drop, loading: 'lazy' }),
-        h('figcaption', null, t.concept),
       ),
     ),
     h(
@@ -207,7 +206,6 @@ export function Appointment({
                 null,
                 h('strong', null, t.selected),
                 h('p', null, desc),
-                h('small', null, t.concept),
                 h(
                   'button',
                   { type: 'button', className: 'small-link', onClick: remove },
